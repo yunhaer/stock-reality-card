@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://yunhaer.com/stock-reality-card/sitemap.xml
